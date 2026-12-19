@@ -2,7 +2,7 @@
 
 ###
 
-<h3 align="center">AI & Software Engineer | Computer Vision Researcher | Full-Stack & Mobile Architect</h3>
+<h3 align="center">AI & Software Engineer | Computer Vision Researcher | Full-Stack & Mobile Architect | Lecturer</h3>
 
 ###
 
@@ -138,7 +138,7 @@
 <h3 align="center">📝 Professional Summary</h3>
 
 <p align="center">
-  <strong>AI and Software Engineering graduate student (MS Artificial Intelligence, GPA 3.67)</strong> with over <strong>8+ years</strong> of professional experience spanning full-stack development, cross-platform mobile applications, and industrial automation.
+  <strong>AI and Software Engineering graduate student (MS Artificial Intelligence, GPA 3.67)</strong> with over <strong>8+ years</strong> of professional experience spanning full-stack development, cross-platform mobile applications, industrial automation, and <strong>academic teaching</strong>.
 </p>
 
 <p align="center">
@@ -146,7 +146,7 @@
 </p>
 
 <p align="center">
-  <strong>77,525 GitHub contributions in the last year</strong> — consistently delivering high-volume, quality code across <strong>20+ major projects</strong>. Proficient in <strong>Flutter, Dart, Python, PHP Laravel</strong>, embedded systems, and industrial automation (VFDs, three-phase motors, IoT). Certified by <strong>IBM (Full Stack, Generative AI Engineering)</strong> and <strong>Meta (Front-End, Android, iOS Development)</strong>. Passionate about bridging cutting-edge AI research with practical industrial solutions for resource-constrained environments and Industry 4.0 applications.
+  <strong>77,525 GitHub contributions in the last year</strong> — consistently delivering high-volume, quality code across <strong>20+ major projects</strong>. Proficient in <strong>Flutter, Dart, Python, PHP Laravel</strong>, embedded systems, and industrial automation (VFDs, three-phase motors, IoT). Certified by <strong>IBM (Full Stack, Generative AI Engineering)</strong> and <strong>Meta (Front-End, Android, iOS Development)</strong>. Passionate about bridging cutting-edge AI research with practical industrial solutions for resource-constrained environments and Industry 4.0 applications. Currently serving as a <strong>Lecturer in the Computer Science Department at BRAINS Institute Peshawar</strong>, teaching undergraduate-level Computer Science courses and mentoring students in programming, computing, and problem-solving skills.
 </p>
 
 <br>
@@ -155,6 +155,7 @@
   📱 <strong>17+ Major Applications Delivered:</strong> RentGo • SwiftGo • PrimeRide • EstateHub • TableHub • StreamHub • MartSwift • QuickEats • ServeSwift • BizCore • StockCore • NewsHub • DishDash • MartXpress • EliteDine • QuizMaster • BrainBox<br>
   🎓 <strong>Certified by:</strong> IBM (Full Stack, Generative AI Engineering) • Meta (Front-End, Android, iOS Development) • DeepLearning.AI (Machine Learning)<br>
   🏭 <strong>Industrial Expertise:</strong> VFDs • Three-Phase Motors • Conveyor Systems • IoT • Edge Computing<br>
+  👨‍🏫 <strong>Academic Role:</strong> Lecturer, Computer Science Department, BRAINS Institute Peshawar<br>
   ⚡ <strong>Passionate about:</strong> Bridging cutting-edge AI research with practical industrial solutions for resource-constrained environments and Industry 4.0 applications
 </p>
 
@@ -218,7 +219,24 @@
 
 | Position | Organization | Duration | Key Responsibilities |
 |----------|-------------|----------|----------------------|
+| **Lecturer (Computer Science)** | BRAINS Institute Peshawar | 2026 – Present | Teaching undergraduate-level Computer Science courses • Preparing lecture materials, presentations, and student learning resources • Delivering practical and theoretical instruction in computing subjects • Designing assessments, assignments, quizzes, and examinations • Evaluating student performance and providing academic guidance • Supporting students in developing fundamental programming, computing, and problem-solving skills • Contributing to academic activities and departmental responsibilities |
 | **Technical Trainee – AI & Industrial Automation** | Advanced Research Lab, CS&IT, Sarhad University of Science & IT | Nov 2022 – April 2026 | AI Research • Computer Vision • VFD Configuration • Edge Computing • Embedded Systems |
+
+</div>
+
+<h3 align="center">👨‍🏫 Lecturer – Detailed Responsibilities (BRAINS Institute Peshawar)</h3>
+
+<div align="center">
+
+| # | Area | Details |
+|---|------|---------|
+| 1 | **Undergraduate Teaching** | Teaching undergraduate-level Computer Science courses, delivering both practical and theoretical instruction in core computing subjects. |
+| 2 | **Lecture Material Preparation** | Preparing comprehensive lecture materials, presentations, and student learning resources to support effective learning outcomes. |
+| 3 | **Practical & Theoretical Instruction** | Delivering practical lab sessions and theoretical lectures covering programming, computing fundamentals, and problem-solving techniques. |
+| 4 | **Assessment Design** | Designing assessments, assignments, quizzes, and examinations aligned with course learning outcomes and academic standards. |
+| 5 | **Student Evaluation & Guidance** | Evaluating student performance, providing constructive feedback, and offering academic guidance to support student success. |
+| 6 | **Skill Development Support** | Supporting students in developing fundamental programming, computing, and problem-solving skills through hands-on practice and mentorship. |
+| 7 | **Academic Contribution** | Contributing to academic activities, departmental responsibilities, and institutional development initiatives. |
 
 </div>
 
@@ -362,6 +380,7 @@
 | **Retail & ERP** | ESC/POS Printer Support, Barcode Sticker Printing, GST/HSN Code Support, Stock Accounting (LIFO/FIFO), Multi-location Inventory, SKU Auto-generation |
 | **Payment Gateways (30+)** | Stripe, PayPal, RazorPay, FlutterWave, PayStack, SSLCommerz, Bkash, Midtrans, Xendit, Fedapay, MyFatoorah, OpenPix, Flexipay, SenangPay, Mercadopago, Paymob, PhonePe, Easypaisa, Telr, Iyzico, Cashfree, Pesapal, 2Checkout, PayTm, Liqpay, PayTabs, Mollie, CashFree |
 | **SMS Gateways** | Twilio, MSG91, Nexmo, Clickatell, 2Factor, BulkSMS, Telesign, Kudi SMS, Infobip, Signalwire, AlphaNet, Fast2SMS |
+| **Academic & Teaching** | Undergraduate Computer Science Instruction • Lecture Material Development • Assessment Design • Student Mentoring • Academic Advising • Curriculum Delivery • Practical Lab Instruction |
 
 </div>
 
@@ -369,6 +388,14 @@
 
 <!-- ===== COMPLETE BADGES SECTION - EVERYTHING FROM YOUR CV ===== -->
 <div align="center" style="margin-top: 15px;">
+
+  <!-- ===== ACADEMIC & TEACHING ===== -->
+  <img src="https://img.shields.io/badge/Lecturer-4B0082?style=for-the-badge&logo=academia&logoColor=white" alt="Lecturer" />
+  <img src="https://img.shields.io/badge/Computer_Science_Education-4B0082?style=for-the-badge&logo=academia&logoColor=white" alt="Computer Science Education" />
+  <img src="https://img.shields.io/badge/Student_Mentoring-4B0082?style=for-the-badge&logo=academia&logoColor=white" alt="Student Mentoring" />
+  <img src="https://img.shields.io/badge/Assessment_Design-4B0082?style=for-the-badge&logo=academia&logoColor=white" alt="Assessment Design" />
+  <img src="https://img.shields.io/badge/Academic_Advising-4B0082?style=for-the-badge&logo=academia&logoColor=white" alt="Academic Advising" />
+  <img src="https://img.shields.io/badge/BRAINS_Institute_Peshawar-4B0082?style=for-the-badge&logo=academia&logoColor=white" alt="BRAINS Institute Peshawar" />
 
   <!-- ===== AI/ML & COMPUTER VISION ===== -->
   <img src="https://img.shields.io/badge/Computer_Vision-5C2D91?style=for-the-badge&logo=opencv&logoColor=white" alt="Computer Vision" />
@@ -568,7 +595,7 @@
 ###
 
 <div align="center">
-  <p><i>🔬 Open to research collaborations | 🏭 Industrial AI projects | 📱 Full-stack development opportunities</i></p>
+  <p><i>🔬 Open to research collaborations | 🏭 Industrial AI projects | 📱 Full-stack development opportunities | 👨‍🏫 Academic partnerships</i></p>
   <p><i>⚡ "Bridging cutting-edge AI research with practical industrial solutions for Industry 4.0"</i></p>
 </div>
 
