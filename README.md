@@ -146,7 +146,7 @@
 </p>
 
 <p align="center">
-  <strong>77,525 GitHub contributions in the last year</strong> — consistently delivering high-volume, quality code across <strong>20+ major projects</strong>. Proficient in <strong>Flutter, Dart, Python, PHP Laravel</strong>, embedded systems, and industrial automation (VFDs, three-phase motors, IoT). Certified by <strong>IBM (Full Stack, Generative AI Engineering)</strong> and <strong>Meta (Front-End, Android, iOS Development)</strong>. Passionate about bridging cutting-edge AI research with practical industrial solutions for resource-constrained environments and Industry 4.0 applications. Currently serving as a <strong>Lecturer in the Computer Science Department at BRAINS Institute Peshawar</strong>, teaching undergraduate-level Computer Science courses and mentoring students in programming, computing, and problem-solving skills.
+  <strong>77,525 GitHub contributions in the last year</strong> — consistently delivering high-volume, quality code across <strong>20+ major projects</strong>. Proficient in <strong>Flutter, Dart, Python, PHP Laravel</strong>, embedded systems, and industrial automation (VFDs, three-phase motors, IoT). Certified by <strong>IBM (Full Stack, Generative AI Engineering)</strong> and <strong>Meta (Front-End, Android, iOS Development)</strong>. Passionate about bridging cutting-edge AI research with practical industrial solutions for resource-constrained environments and Industry 4.0 applications. Currently serving as a <strong>Lecturer in the Computer Science Department at BRAINS Institute Peshawar (Oct 2026 – Present)</strong>, teaching undergraduate-level Computer Science courses and mentoring students in programming, computing, and problem-solving skills.
 </p>
 
 <br>
@@ -155,7 +155,7 @@
   📱 <strong>17+ Major Applications Delivered:</strong> RentGo • SwiftGo • PrimeRide • EstateHub • TableHub • StreamHub • MartSwift • QuickEats • ServeSwift • BizCore • StockCore • NewsHub • DishDash • MartXpress • EliteDine • QuizMaster • BrainBox<br>
   🎓 <strong>Certified by:</strong> IBM (Full Stack, Generative AI Engineering) • Meta (Front-End, Android, iOS Development) • DeepLearning.AI (Machine Learning)<br>
   🏭 <strong>Industrial Expertise:</strong> VFDs • Three-Phase Motors • Conveyor Systems • IoT • Edge Computing<br>
-  👨‍🏫 <strong>Academic Role:</strong> Lecturer, Computer Science Department, BRAINS Institute Peshawar<br>
+  👨‍🏫 <strong>Academic Role:</strong> Lecturer, Computer Science Department, BRAINS Institute Peshawar (Oct 2026 – Present)<br>
   ⚡ <strong>Passionate about:</strong> Bridging cutting-edge AI research with practical industrial solutions for resource-constrained environments and Industry 4.0 applications
 </p>
 
@@ -219,7 +219,7 @@
 
 | Position | Organization | Duration | Key Responsibilities |
 |----------|-------------|----------|----------------------|
-| **Lecturer (Computer Science)** | BRAINS Institute Peshawar | 2026 – Present | Teaching undergraduate-level Computer Science courses • Preparing lecture materials, presentations, and student learning resources • Delivering practical and theoretical instruction in computing subjects • Designing assessments, assignments, quizzes, and examinations • Evaluating student performance and providing academic guidance • Supporting students in developing fundamental programming, computing, and problem-solving skills • Contributing to academic activities and departmental responsibilities |
+| **Lecturer (Computer Science)** | BRAINS Institute Peshawar | **Oct 2026 – Present** | Teaching undergraduate-level Computer Science courses • Preparing lecture materials, presentations, and student learning resources • Delivering practical and theoretical instruction in computing subjects • Designing assessments, assignments, quizzes, and examinations • Evaluating student performance and providing academic guidance • Supporting students in developing fundamental programming, computing, and problem-solving skills • Contributing to academic activities and departmental responsibilities |
 | **Technical Trainee – AI & Industrial Automation** | Advanced Research Lab, CS&IT, Sarhad University of Science & IT | Nov 2022 – April 2026 | AI Research • Computer Vision • VFD Configuration • Edge Computing • Embedded Systems |
 
 </div>
